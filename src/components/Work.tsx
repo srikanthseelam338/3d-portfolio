@@ -5,11 +5,11 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "CallHQ",
-    category: "Voice AI Calling Platform",
-    tools: "Voice AI, Calling Automation, CRM Integrations",
-    image: "/images/callhq.png",
-    link: "https://callhq.ai",
+    title: "Survey Management System",
+category: "Banking Backend Application",
+tools: "Java, Spring Boot, Microservices, REST APIs, MySQL, JUnit",
+image: "/images/survey-management.png",
+link: "Client Project - Citi Bank",
   },
   {
     title: "Whatsapp Automation",

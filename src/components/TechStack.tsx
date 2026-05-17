@@ -13,14 +13,15 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
+  "\images\java-black-2560x1080-16069.png",
+  "/images/Micro.jpg",
   "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
+  "/images/Mockito.jpg",
+  "/images/rest.jpg",
   "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "images\spring-boot-logo-ytube.webp",
+  "\images\css-multiple-backgrounds-1200x675.png",
+  "\images\Blog_Common_Image_HTML_OG_Image_53083794ac.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 

@@ -15,48 +15,45 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Co-Founder</h4>
-                <h5>CallHQ.ai</h5>
+                <h4>Java Backend Developer</h4>
+                {/* <h5>CallHQ.ai</h5> */}
               </div>
-              <h3>NOW</h3>
+              <h3></h3>
             </div>
             <p>
-              Building CallHQ.ai, a voice AI platform for
-              automating customer calls, support, and conversions.
+             Java Backend Developer with 2+ years of experience in Java, Spring Boot,
+              Microservices, and REST API development at Virtusa for Citi Bank.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Adobe</h4>
-                <h5>6+ years · Noida</h5>
+                <h4>Virtusa</h4>
+                <h5>2+ years · Hyderabad</h5>
               </div>
-              <h3>2017–24</h3>
+              <h3>2021–23</h3>
             </div>
             <p>
-              Senior Lead Software Engineer (Feb 2024 – May 2024). Lead Software
-              Engineer (Feb 2021 – Feb 2024). Software Engineer II (Dec 2017 –
-              Feb 2021): internationalization, globalization, and localization for
-              Adobe Technical Communication Suite; functional and linguistic testing
-              strategy; in-house tooling; collaboration with product and engineering
-              for high-quality localized releases.
+           Java Backend Developer with 2+ years of experience in Java,
+           Spring Boot, Microservices, and REST API development at Virtusa for Citi Bank.
+           
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Consultant</h4>
-                <h5>Genpact Headstrong </h5>
+                <h4>GRADUATE</h4>
+                <h5>University of Hertfordshire</h5>
               </div>
-              <h3>2016–17</h3>
+              <h3>2024–25</h3>
             </div>
             <p>
-              Sep 2016 – Nov 2017. Developed and maintained WCF services consumed
-              by the UI; deployment support across environments; NUnit tests and
-              coverage; bug fixes from QA and users; database work.
+           MSc graduate in Computer Science from University of Hertfordshire with
+           hands-on experience in AI-based defect detection using TensorFlow and Flask.
+           Skilled in building scalable backend systems, Agile development, and problem-solving.
             </p>
           </div>
-          <div className="career-info-box">
+          {/* <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
                 <h4>Sf Engineer</h4>
@@ -68,7 +65,7 @@ const Career = () => {
               Software engineering across enterprise projects, contributing to
               design, development, and delivery of business applications.
             </p>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>

@@ -87,20 +87,24 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>AI & AUTOMATION</h3>
-              <h4>Workflow Intelligence for Organizations</h4>
-              <p>
-                AI specialist helping organizations automate workflows—internal ops
-                and customer-facing—so teams ship faster with less manual work.
-              </p>
+              <h3>JAVA BACKEND DEVELOPMENT</h3>
+<h4>Scalable Backend Solutions & Enterprise Applications</h4>
+<p>
+  Java Backend Developer experienced in building scalable enterprise applications
+  using Spring Boot, Microservices, and REST APIs for banking and business systems.
+  Skilled in Agile development, backend architecture, database management, and
+  AI-powered application development.
+</p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">LLMs &amp; agents</div>
-                <div className="what-tags">Workflow design</div>
-                <div className="what-tags">RAG &amp; retrieval</div>
-                <div className="what-tags">Evals &amp; guardrails</div>
-                <div className="what-tags">Integrations</div>
-                <div className="what-tags">Product strategy</div>
+                <div className="what-tags">java</div>
+                <div className="what-tags">Html</div>
+                <div className="what-tags">REST &amp; real-time APIs</div>
+                <div className="what-tags">mySQL</div>
+                <div className="what-tags">microservices</div>
+                <div className="what-tags">spring boot</div>
+                <div className="what-tags">junit &amp; Mockito</div>
+                <div className="what-tags">css</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -124,21 +128,24 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BUILD &amp; SCALE</h3>
-              <h4>Shipping AI in Production</h4>
-              <p>
-                I build the systems behind it: APIs, data, voice/real-time, and
-                full-stack products—production-ready, not slide decks.
-              </p>
+              <h3>JAVA BACKEND ENGINEERING</h3>
+<h4>Building Scalable APIs & High-Performance Systems</h4>
+<p>
+  Backend-focused developer with experience delivering enterprise-grade applications
+  using Java, Spring Boot, and Microservices for global banking solutions.
+  Passionate about creating secure, scalable, and efficient systems with clean
+  architecture, REST APIs, and modern development practices.
+</p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Python</div>
+                <div className="what-tags">java</div>
+                <div className="what-tags">Html</div>
                 <div className="what-tags">REST &amp; real-time APIs</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Cloud &amp; infra</div>
+                <div className="what-tags">mySQL</div>
+                <div className="what-tags">microservices</div>
+                <div className="what-tags">spring boot</div>
+                <div className="what-tags">junit &amp; Mockito</div>
+                <div className="what-tags">css</div>
               </div>
               <div className="what-arrow"></div>
             </div>
